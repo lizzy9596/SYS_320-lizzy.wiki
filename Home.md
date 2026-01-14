@@ -14,3 +14,4 @@ Students will learn how to integrate programming into operating system managemen
 * Select the most efficient native commands functions to complete administrative tasks
 
 ## Labs
+### [[ Git Repositories ]]
