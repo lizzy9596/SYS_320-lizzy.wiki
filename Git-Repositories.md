@@ -1,1 +1,1 @@
-# Windows GIT Repository Connection
+# GIT Repository Connection
